@@ -4,7 +4,7 @@ Tags: countdown, email, timer, gif
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 12.9.4
+Stable tag: 12.9.9
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -12,7 +12,7 @@ Create one countdown in WordPress and use it in emails and on websites. No exter
 
 == Description ==
 
-Create countdowns locally for WordPress, external websites and email. No external account or API key.
+Local countdowns for WordPress, websites and email.
 
 **Features**
 
@@ -22,15 +22,13 @@ Create countdowns locally for WordPress, external websites and email. No externa
 * Custom colors, labels, sizes, five local font faces and local TTF/OTF files.
 * Optional, proportionally fitted image after expiry.
 * Alt text and reserved image space.
-* Holiday/occasion presets, Quick Create and a dashboard widget.
-* On-demand status checks, an anonymous image test and a redacted support report.
+* Presets and dashboard Quick Create.
 * English, Polish, German, Spanish and French label presets.
-* Translation-ready English admin.
-* Opt-in cleanup on uninstall; settings are retained by default.
+* Optional uninstall cleanup.
 
 **Requirements and limitations**
 
-Requires WordPress 6.4+, PHP 8.1+ and GD. FreeType enables fonts; Imagick animates GIFs. Raster cache misses use session locks; if unavailable, iframes use system fonts. The iframe ticks locally without Imagick; email GIFs retain their static fallback.
+Requires WordPress 6.4+, PHP 8.1+ and GD. FreeType enables fonts and Imagick animates GIFs. Iframes tick without Imagick and use system fonts when raster locks are unavailable. Email GIFs retain a static fallback.
 
 Use a public HTTPS image URL. Email clients/proxies may block, prefetch or cache images, or show a still frame. A downloaded GIF cannot refresh itself. Retain the visible deadline and test your complete campaign.
 
@@ -106,6 +104,21 @@ Deactivation retains data. Opt-in, per-site uninstall cleanup removes owned opti
 6. Read suggested wording in the WordPress Privacy Policy Guide.
 
 == Changelog ==
+
+= 12.9.9 =
+* Pair color pickers with editable HEX values.
+
+= 12.9.8 =
+* Vertically center timers with empty labels.
+
+= 12.9.7 =
+* Fix overflow in compact iframe embeds.
+
+= 12.9.6 =
+* Keep promo bar digits updating with reduced motion.
+
+= 12.9.5 =
+* Support transparent timer embeds in Tickloom Notification & Promo Bars.
 
 = 12.9.4 =
 * Shorten the WordPress admin menu labels to Tickloom timers and Timers.
